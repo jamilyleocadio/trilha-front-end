@@ -7,11 +7,14 @@ Identificação de Informações falsas e disseminação de imagens falsificadas
 # Solução Proposta
 Um sistema utilizando Inteligência Artificial especificamente treinado com data de bancos de dados específicos de fontes confiaveis e avaliadas
 # Telas Desenvolvidas
-![Prototipo Funcional](<img width="1070" height="653" alt="prototipo" src="https://github.com/user-attachments/assets/4b9a9a82-07fa-483b-b56b-d7112268b2f2" />
+![Prototipo Funcional]<img width="1070" height="653" alt="prototipo" src="https://github.com/user-attachments/assets/2f6f4a0b-3b51-45de-8d76-b3553500cdf1" />
+
 )
-![esqueleto](<img width="689" height="403" alt="esqueleto" src="https://github.com/user-attachments/assets/f91fda31-20c4-40d8-9933-0739a10a2925" />
+![esqueleto](<img width="689" height="403" alt="esqueleto" src="https://github.com/user-attachments/assets/0407ad57-976b-44ee-90ca-0a6c464f5070" />
+
 )
-![Problema e fluxograma](<img width="1310" height="472" alt="ideacao" src="https://github.com/user-attachments/assets/5057f57d-f965-4639-a5b7-5665a74020b3" />
+![Problema e fluxograma](<img width="1310" height="472" alt="ideacao" src="https://github.com/user-attachments/assets/74859ea2-8585-4ca8-aff2-1bbe12704819" />
+
 )
 
 
