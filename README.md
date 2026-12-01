@@ -1,4 +1,4 @@
-<img width="1070" height="653" alt="prototipo" src="https://github.com/user-attachments/assets/f2de7af5-2f9b-482a-bbb9-2e8c7b9fb5bc" />
+
 # Sobre o Projeto
 Nosso projeto visa ajudar na identificação de informações falsas, tanto quanto referente a noticias,
 imagens e sites.
@@ -9,8 +9,10 @@ Um sistema utilizando Inteligência Artificial especificamente treinado com data
 # Telas Desenvolvidas
 ![Prototipo Funcional](./<img width="1070" height="653" alt="prototipo" src="https://github.com/user-attachments/assets/4b9a9a82-07fa-483b-b56b-d7112268b2f2" />
 )
-![esqueleto](./images/esqueleto.png)
-![Problema e fluxograma](./images/ideacao.png)
+![esqueleto](<img width="689" height="403" alt="esqueleto" src="https://github.com/user-attachments/assets/f91fda31-20c4-40d8-9933-0739a10a2925" />
+)
+![Problema e fluxograma](<img width="1310" height="472" alt="ideacao" src="https://github.com/user-attachments/assets/5057f57d-f965-4639-a5b7-5665a74020b3" />
+)
 
 
 # Figma
