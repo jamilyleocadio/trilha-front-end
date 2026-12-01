@@ -1,3 +1,4 @@
+<img width="1070" height="653" alt="prototipo" src="https://github.com/user-attachments/assets/f2de7af5-2f9b-482a-bbb9-2e8c7b9fb5bc" />
 # Sobre o Projeto
 Nosso projeto visa ajudar na identificação de informações falsas, tanto quanto referente a noticias,
 imagens e sites.
@@ -6,7 +7,8 @@ Identificação de Informações falsas e disseminação de imagens falsificadas
 # Solução Proposta
 Um sistema utilizando Inteligência Artificial especificamente treinado com data de bancos de dados específicos de fontes confiaveis e avaliadas
 # Telas Desenvolvidas
-![Prototipo Funcional](./images/prototipo.png)
+![Prototipo Funcional](./<img width="1070" height="653" alt="prototipo" src="https://github.com/user-attachments/assets/4b9a9a82-07fa-483b-b56b-d7112268b2f2" />
+)
 ![esqueleto](./images/esqueleto.png)
 ![Problema e fluxograma](./images/ideacao.png)
 
